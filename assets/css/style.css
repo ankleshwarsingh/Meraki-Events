@@ -1,0 +1,399 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5
+ {
+    font-family: 'Playfair Display', serif;
+}
+
+/* header Start */
+/* Default Transparent Navbar */
+.navbar-custom {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Default link color (white on dark) */
+.navbar-custom .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    margin-left: 30px;
+    transition: color 0.3s ease;
+}
+
+/* Hover + Active */
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ff4f81 !important;
+    /* pink hover */
+}
+
+/* On Scroll (light background) */
+.navbar-scrolled {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-scrolled .nav-link {
+    color: #000 !important;
+    /* dark text */
+}
+
+.navbar-scrolled .nav-link:hover,
+.navbar-scrolled .nav-link.active {
+    color: #ff4f81 !important;
+}
+
+/* Chat Button */
+.chat-btn {
+    border: 2px solid #ff4f81 !important;
+    color: #ff4f81 !important;
+    transition: all 0.5s ease !important;
+}
+
+.navbar .btn:hover {
+    background-color: #ff4f81 !important;
+    color: #fff !important;
+    border-color: #ff4f81 !important;
+}
+.chat-btn:hover {
+    background-color: #ff4f81 !important;
+    color: #fff !important;
+    border-color: #ff4f81 !important;
+}
+/* Header Ends */
+
+/* Home Start */
+/* Hero Start */
+.hero {
+    height: 100vh;
+    /* full screen */
+    overflow: hidden;
+}
+
+.hero-image {
+    object-fit: cover;
+    height: 100vh;
+    
+}
+
+.hero-text {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    text-shadow: 0px 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.hero-text p {
+    text-shadow: 0px 3px 6px rgba(0, 0, 0, 0.5);
+}
+.learn-btn{
+    border: 2px solid #ff4f81 !important;
+    background-color: #ff4f81 !important;
+    color: #fff !important;
+    transition: all 0.5s ease !important;
+}
+.learn-btn:hover {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #ff4f81 !important;
+}
+/* Hero Ends */
+
+.services-btn {
+    border: 2px solid #ff4f81 !important;
+    color: #ff4f81 !important;
+    transition: all 0.4s ease !important;
+}
+
+.services-btn:hover {
+    background-color: #ff4f81 !important;
+    color: #fff !important;
+    border-color: #ff4f81 !important;
+}
+/* Services Start */
+.royal-services {
+    background: #111;
+    color: #fff;
+    position: relative;
+  }
+  
+  .royal-services .service-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+  }
+  
+  .royal-services .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+    border-color: #ff4f81;
+  }
+  
+  .royal-services .icon {
+    font-size: 2.5rem;
+    color: #ff4f81;
+  }
+  
+/* Services Ends */
+/* Gallery Start */
+.royal-heading {
+    font-family: 'Playfair Display', serif; /* Royal serif font */
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #222;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+  }
+  
+  .royal-heading::after {
+    content: "";
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(to right, #ff4f81, #ff8ba0);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+  }
+  
+/* Gallery Ends */
+
+
+/* 5 Steps Start */
+.plan-event {
+    background-color: #f9f9f9;
+  }
+  
+  .step-box {
+    padding: 20px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .step-icon {
+    font-size: 40px;
+    color: #ff4f81;
+  }
+  
+  .step-box:hover {
+    transform: translateY(-8px);
+  }
+  
+/* 5 Steps Ends  */
+/* Parallel Start */
+.parallax-section {
+    position: relative;
+    height: 400px;
+    background: url('../images/meraki-hero.jpg') no-repeat center center / cover;
+    background-attachment: fixed; /* Static background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+
+  
+  .parallax-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8); /* Dark overlay for text readability */
+  }
+
+  
+  .parallax-section .content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 20px;
+  }
+  
+  .parallax-section h2 {
+    font-family: 'Playfair Display', serif;
+    text-shadow: 0px 4px 8px rgba(0,0,0,0.7);
+  }
+  
+  .parallax-section p {
+    text-shadow: 0px 3px 6px rgba(0,0,0,0.6);
+  }
+  
+/* Parallel Ends */
+/* Testimonial Start */
+.testimonials {
+    background: #f9f9f9;
+  }
+  
+  .testimonial-card {
+    background: #fff;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  }
+  
+  .testimonial-text {
+    font-style: italic;
+    color: #555;
+  }
+  
+  .stars {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+  
+/* Testimonial Ends */
+/* Watch Our Events Start */
+.video-card {
+    cursor: pointer;
+    overflow: hidden;
+  }
+  
+  .video-card img {
+    transition: transform 0.4s ease;
+  }
+  
+  .video-card:hover img {
+    transform: scale(1.05);
+  }
+  
+  .play-btn {
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 50%;
+  }
+  
+/* Watch Our Events Ends */
+/* FAQ Start */
+.faq .accordion-button {
+    background-color: #f8f9fa;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  
+  .faq .accordion-button:not(.collapsed) {
+    background-color: #ff4f81;
+    color: #fff;
+    box-shadow: none;
+  }
+  
+  .faq .accordion-body {
+    background: #fff;
+    color: #333;
+  }
+  
+/* FAQ Ends */
+
+/* Wedding Parallax Start */
+.wedding-parallax {
+    position: relative;
+    height: 500px;
+    background: url('../images/meraki-hero2.jpg') no-repeat center center / cover;
+    background-attachment: fixed; /* Parallax effect */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  /* Mobile devices */
+@media (max-width: 768px) {
+    .wedding-parallax {
+      height: 100vh; /* full screen on mobile */
+      /* background-attachment: scroll;  */
+    }
+  }
+  .wedding-parallax::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8); /* dark overlay */
+  }
+  
+  .wedding-parallax .content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    padding: 20px;
+  }
+  
+  .wedding-parallax h2 {
+    font-family: 'Playfair Display', serif;
+    
+    text-shadow: 0px 4px 8px rgba(0,0,0,0.8);
+  }
+  
+  .wedding-parallax p {
+    text-shadow: 0px 3px 6px rgba(0,0,0,0.7);
+    font-size: 1.1rem;
+  }
+  
+/* Wedding Parallax Ends */
+
+/* home Ends */
+/* Footer Start */
+.footer {
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  .footer a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .footer a:hover {
+    color: #ff4f81;
+  }
+  
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+  
+  .social-icon {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 18px;
+    color: #333 !important;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    color: #ff4f81 !important;
+    transform: scale(1.1);
+  }
+  
+/* Footer Ends */
